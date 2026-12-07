@@ -30,3 +30,5 @@ A multiple linear regression model built **from scratch with NumPy**: model, cos
 Open `california_linear_regression.ipynb` in Jupyter or Google Colab and run all cells.
 
 Requirements: `numpy`, `pandas`, `matplotlib`, `scikit-learn`
+
+[Checklist used for this project](CHECKLIST.md)
