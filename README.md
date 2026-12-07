@@ -9,15 +9,21 @@ Most models are first built **from scratch with NumPy** to understand how they w
 | # | Project | Topic | Dataset |
 |---|---|---|---|
 | 01 | [Predicting California house prices](01-linear-regression-california-housing/) | Multiple linear regression, gradient descent | California Housing |
+| 02 | [Classifying breast tumours](02-logistic-regression-breast-cancer/) | Logistic regression, classification metrics, decision boundary | Breast Cancer Wisconsin |
 
 ## Repository structure
 
-Each project has its own folder, numbered in the order it was done:
+Each project has its own folder, numbered in the order it was done. Each folder has a `CHECKLIST.md` with the steps to train that kind of model:
 
 ```
 machine-learning-projects/
 ├── 01-linear-regression-california-housing/
 │   ├── california_linear_regression.ipynb
+│   ├── CHECKLIST.md
+│   └── README.md
+├── 02-logistic-regression-breast-cancer/
+│   ├── breast_cancer_logistic_regression.ipynb
+│   ├── CHECKLIST.md
 │   └── README.md
 └── ...
 ```
