@@ -10,6 +10,7 @@ Most models are first built **from scratch with NumPy** to understand how they w
 |---|---|---|---|
 | 01 | [Predicting California house prices](01-linear-regression-california-housing/) | Multiple linear regression, gradient descent | California Housing |
 | 02 | [Classifying breast tumours](02-logistic-regression-breast-cancer/) | Logistic regression, classification metrics, decision boundary | Breast Cancer Wisconsin |
+| 03 | [Predicting diabetes progression](03-linear-regression-diabetes/) | Multiple linear regression, baseline, residuals, polynomial features | Diabetes (scikit-learn) |
 
 ## Repository structure
 
@@ -24,6 +25,9 @@ machine-learning-projects/
 ├── 02-logistic-regression-breast-cancer/
 │   ├── breast_cancer_logistic_regression.ipynb
 │   ├── CHECKLIST.md
+│   └── README.md
+├── 03-linear-regression-diabetes/
+│   ├── diabetes_progression_linear_regression.ipynb
 │   └── README.md
 └── ...
 ```
