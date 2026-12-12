@@ -11,7 +11,8 @@ A multiple linear regression model built **from scratch with NumPy**: model, cos
 5. Choosing the learning rate by comparing learning curves (α = 0.001 → 0.1)
 6. Evaluating on the test set with the cost function J
 7. Checking the results against scikit-learn's `LinearRegression`
-8. Interpreting the learned weights
+8. Testing polynomial features (degrees 1, 2 and 3)
+9. Interpreting the learned weights
 
 ## Results
 
@@ -23,6 +24,7 @@ A multiple linear regression model built **from scratch with NumPy**: model, cos
 | Typical error (√(2·J_test)) | ≈ $64,000 |
 
 - The weights match scikit-learn's `LinearRegression` to within 0.004.
+- Degree-2 polynomial features lower the typical error to about $60,000, while degree 3 overfits (about $76,000 on the test set).
 - `MedInc` (median income) has the largest positive effect, and `Latitude`/`Longitude` have large negative effects: prices fall further from the coast.
 
 ## Run it
